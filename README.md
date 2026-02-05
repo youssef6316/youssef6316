@@ -1,5 +1,5 @@
 # 💫 About Me:
-- 🌱 I’m currently learning Time-series analysis & NLP<br>- 👯 I’m looking to collaborate on Deep learning projects<br>- 💬 Ask me about Data science & MLOps<br>- 📫 How to reach me: youssef.yacoub631@gmail.com
+- 🌱 I’m currently learning LLMS & AI Agents<br>- 👯 I’m looking to collaborate on projects<br>- 💬 Ask me about AI & ML<br>- 📫 How to reach me: youssef.yacoub631@gmail.com
 
 
 ## 🌐 Socials:
